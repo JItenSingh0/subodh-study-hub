@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A student-built study resource hub for University of Rajasthan learners.">
+  <title>RU Study Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">RU</span><span>Study Hub<small>STUDENT RESOURCE PORTAL</small></span></a>
+    <nav><a href="#resources">Study material</a><a href="#exam-prep">AI Exam Prep</a><a href="#about">About</a></nav>
+    <a class="upload-link" href="mailto:admin@example.com?subject=Study%20material%20submission">Contribute material ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">UNIVERSITY OF RAJASTHAN · STUDENT RESOURCE HUB</span>
+        <h1>Your semester.<br><em>One study space.</em></h1>
+        <p>Find previous-year papers, syllabus, notes and solved papers — organised by course, semester and subject.</p>
+        <a class="primary-btn" href="#resources">Explore study material <span>→</span></a>
+        <div class="hero-note"><span class="live-dot"></span> Student-led resource library · Free access</div>
+      </div>
+      <div class="hero-art" aria-label="Study resources illustration">
+        <div class="paper paper-back"><span>SEMESTER NOTES</span><b>Study smarter.</b><i>Organised resources</i></div>
+        <div class="paper paper-front"><div class="paper-icon">✦</div><span>YOUR STUDY KIT</span><h3>Prepare with<br>confidence.</h3><div class="paper-lines"></div><small>PYQ · NOTES · SYLLABUS</small></div>
+        <div class="floating-chip chip-one">PDF library ↗</div><div class="floating-chip chip-two">Made for students</div>
+      </div>
+    </section>
+
+    <section class="search-panel" id="resources">
+      <div><span class="eyebrow">RESOURCE LIBRARY</span><h2>What are you studying today?</h2></div>
+      <label class="searchbox"><span>⌕</span><input id="searchInput" placeholder="Search course, subject or topic..." autocomplete="off"></label>
+      <div class="filters">
+        <label>Course<select id="courseFilter"><option value="">All courses</option></select></label>
+        <label>Semester<select id="semesterFilter"><option value="">All semesters</option></select></label>
+        <label>Material<select id="typeFilter"><option value="">All material</option><option>PYQ</option><option>Syllabus</option><option>Notes</option><option>Solved Paper</option></select></label>
+      </div>
+      <div class="results-heading"><h3>Available resources</h3><span id="resultCount">0 resources</span></div>
+      <div id="resourceGrid" class="resource-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>No matching resources yet. Try another filter or contribute material.</div>
+    </section>
+
+    <section class="ai-section" id="exam-prep">
+      <div class="ai-copy"><span class="eyebrow light">YOUR EXAM PREP ASSISTANT</span><h2>From syllabus to<br><em>exam-ready.</em></h2><p>Choose a course, semester and subject to prepare a focused study pack from the resources available in this library.</p><ul><li>PYQ-based topic review</li><li>Important practice questions</li><li>Easy Hinglish explanations</li><li>Revision notes and formula sheets</li></ul></div>
+      <div class="ai-card">
+        <div class="ai-card-top"><span class="spark">✳</span><span>EXAM PREPARATION</span><span class="beta">PLANNED</span></div>
+        <label>Course<select id="aiCourse"><option value="">Select course</option></select></label>
+        <label>Semester<select id="aiSemester"><option value="">Select semester</option></select></label>
+        <label>Subject<input id="aiSubject" placeholder="e.g. Differential Calculus"></label>
+        <button id="prepButton" class="primary-btn full" type="button">Prepare my study pack <span>→</span></button>
+        <p class="small-note" id="aiMessage">AI generation will be enabled after a secure AI service is connected. No API key is placed in the public website.</p>
+      </div>
+    </section>
+
+    <section class="contribute" id="about">
+      <div><span class="eyebrow">BUILD THE LIBRARY TOGETHER</span><h2>Have a useful paper or notes?</h2><p>Help other students by sharing material you have permission to distribute. Submissions should be checked before publication.</p></div>
+      <a class="secondary-btn" href="mailto:admin@example.com?subject=RU%20Study%20Hub%20contribution">Share a resource ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">RU</span><span>Study Hub<small>STUDENT RESOURCE PORTAL</small></span></a><p>Independent student initiative. Not affiliated with or endorsed by the University of Rajasthan.</p><span>© <span id="year"></span> RU Study Hub</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
